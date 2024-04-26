@@ -1,4 +1,4 @@
-Welcome to the keithSimpleBot wiki!
+Welcome to the keith Simple Bot wiki!
 
 # Setup
 ```gradle
