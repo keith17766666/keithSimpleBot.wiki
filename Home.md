@@ -16,3 +16,6 @@ dependencies {
     implementation("com.github.keith17766666:keithSimpleBot:${simpleBotVersion}")
 }
 ```
+
+# How to run?
+Set your Token in the first of args and run it, if you see "keith's bot started", that mean your bot started!
